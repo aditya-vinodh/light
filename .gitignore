@@ -1,0 +1,13 @@
+.zig-cache/
+zig-out/
+.DS_Store
+*.db
+*.db-wal
+*.db-shm
+data/
+web/node_modules/
+web/dist/
+.env
+.env.*
+
+
