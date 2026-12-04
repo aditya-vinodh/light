@@ -1,6 +1,6 @@
 # Light
 
-A minimal, always-on personal agent runtime built in **Zig**, **Lua 5.5**, **SQLite**, and **Svelte 5**, designed around **Gemini 4**.
+A minimal, always-on agent runtime built in **Zig**, **Lua 5.5**, **SQLite**, and **Svelte 5**, designed around **Gemini 4**.
 
 Light compiles into a single self-contained native binary (Lua 5.5.1 and SQLite 3.54.1 with FTS5 are vendored directly in `build.zig`). Idle agents use zero RAM and zero threads, while active agents can inspect and evolve their own behavior safely inside a sandboxed 4-file Lua harness.
 
@@ -8,7 +8,7 @@ Light compiles into a single self-contained native binary (Lua 5.5.1 and SQLite 
 
 ## Architecture
 
-Most personal agent setups run into the same three traps:
+Most agent setups run into the same three traps:
 
 1. **Heavy runtime overhead.** Giving every agent its own long-lived container or Node/Python process burns gigabytes of RAM just to sit idle waiting for a message or a morning cron job.
 2. **Hardcoded harnesses that fight the model.** Frameworks bake opinions about compaction, memory structure, tool routing, and multi-agent delegation deep into the runtime. When you want an agent to work differently (or adapt itself over time), you end up fighting the framework.

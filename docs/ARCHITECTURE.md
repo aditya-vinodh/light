@@ -1,6 +1,6 @@
 # Light — Architecture & Design Notes
 
-A minimal, always-on personal agent built in **Zig** (0.17.1), **Lua 5.5.1**, **SQLite 3.54.1**, and **Svelte**, designed around **Gemini 4**.
+A minimal, always-on agent runtime built in **Zig** (0.17.1), **Lua 5.5.1**, **SQLite 3.54.1**, and **Svelte**, designed around **Gemini 4**.
 
 ---
 
